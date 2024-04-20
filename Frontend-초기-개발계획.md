@@ -1,5 +1,3 @@
-Here's the markdown version of the text:
-
 # Next.js, Context API, 그리고 Tailwind CSS 활용 예정.
 
 ## 1. 프로젝트 설정
