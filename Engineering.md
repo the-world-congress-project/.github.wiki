@@ -77,7 +77,6 @@ GitHub Flow를 사용하여 간소화된 브랜치 관리와 빠른 반복 개�
 6. 코드 리뷰 및 피드백 반영
 7. 'main' 브랜치로 병합
 
-[[/subpage/frontent|Frontend 초기 개발계획]]
 
 ## 라이선스
 
