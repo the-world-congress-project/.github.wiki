@@ -23,7 +23,7 @@
 
 ```
 
-### Endpoint: `/authenticate`
+### Endpoint: `/login`
 ```json
 {
   "method": "POST",
@@ -52,14 +52,76 @@
   "endpoint": "/submit-opinion",
   "request": {
     "userId": "string",
-    "opinionText": "string",
-    "topicId": "string"
+    "opinionContent": "string",
+    "topicId": "string",
+    "attachments": [
+      {
+        "type": "image",
+        "url": "string"
+      }
+    ]
   },
   "response": {
     "opinionId": "string",
     "message": "Opinion submitted successfully."
   }
 }
+```
+
+### Endpoint: '/opinions/:opinion-id'
+```json
+{
+  "method": "GET",
+  "endpoint": "/get-opinion",
+  "request": {
+    "opinionId": "string"
+  },
+  "response": {
+    "opinionId": "string",
+    "userId": "string",
+    "opinionText": "string",
+    "topicId": "string",
+    "tags": ["string"],
+    "anonymous": "boolean",
+    "attachments": [
+      {
+        "type": "image",
+        "url": "string"
+      }
+    ],
+    "message": "Opinion retrieved successfully."
+  }
+}
+```
+
+### Endpoint: `/opinions`
+```json
+{
+  "method": "GET",
+  "endpoint": "/list-opinions",
+  "request": {
+    "userId": "string"
+  },
+  "response": {
+    "opinions": [
+      {
+        "opinionId": "string",
+        "opinionText": "string",
+        "topicId": "string",
+        "tags": ["string"],
+        "anonymous": "boolean",
+        "attachments": [
+          {
+            "type": "image",
+            "url": "string"
+          }
+        ]
+      }
+    ],
+    "message": "Opinions listed successfully."
+  }
+}
+
 ```
 
 ### Endpoint: `/vote`
