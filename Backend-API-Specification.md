@@ -68,7 +68,7 @@
 }
 ```
 
-### Endpoint: '/opinions/:opinion-id'
+### Endpoint: `/opinions/:opinion-id`
 ```json
 {
   "method": "GET",
